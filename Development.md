@@ -1,7 +1,4 @@
-
-# Development
-
-Development will be completely open source. The project will be hosted on GitHub from day one. *?Assets will be kept separate from the code repo.?*
+Development will be completely open source. The project will be hosted on GitHub from day one.
 
 ## Technology
 
@@ -16,7 +13,6 @@ Communication between the client and server will happen over [socket.io](http://
 The console interfaces will be in DOM. By exposing a consistent and clean socket.io interface and a framework agnostic game model, developers will be free to choose which DOM technology to use when creating consoles and clients. Core dev will probably use [AngularJS](https://angularjs.org/).
 
 The viewscreen will be WebGL, probably using the [THREE.js](http://threejs.org) library with [S3age](https://github.com/DavidSouther/S3age) and others plugins, as needed. Consoles themselves can, of course, use WebGL to display their interface. The helm would have a 3d rendering of the current trajectory and attitude. Engineering would have a detailed schematic of the player's vessel. Weapons would have a schematic of the enemy vessel, to use for specifying targets.
-
 
 [WebRTC](http://www.webrtc.org/) offers some great opportunities for doing neat things in the multiplayer, including a "cheap" ventrillo alternative. This could also be a fun "open hailing frequencies" game mechanic - set up a webcam correctly, and get the full experience of Captains staring each other down over massive viewscreens!
 
@@ -34,7 +30,7 @@ The server will be a node server that compiles and serves client assets on the f
 
 ### Code
 
-Code will be written in [CoffeeScript](http://coffeescript.org), [Jade](http://jade-lang.org), [Stylus](http://learnboost.github.io/stylus/), and Web GLSL.
+Code will be written in [Typescript](http://typescript-lang.org), [Jade](http://jade-lang.org), [Stylus](http://learnboost.github.io/stylus/), and Web GLSL.
 
 ## Phases
 
@@ -99,3 +95,4 @@ At this point, we have two (three?) working consoles, all the basics of ship com
 ### Full Game
 * **Engagements** Large scale set pieces, composed of several objectives. About 45 minutes' worth of playable content per engagement.
 * **Campaigns** Groups of engagements with a good story and progression. Should shoot for about 10 hours of playtime, ~14 engagements.
+* **Ecosystem** Complete ecosystem to sell campaigns, assets, etc.
