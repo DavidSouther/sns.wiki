@@ -1,0 +1,7 @@
+* [Home](./Home)
+* [Guiding Principles](./Guiding-Principles)
+* [Gameplay](./Gameplay)
+* [Game Mechanics](./Game-Mechanics)
+* [Development](./Development)
+* [Lore](./Lore)
+* [Inspirations](./Inspirations)
