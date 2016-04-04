@@ -1,0 +1,27 @@
+* **Bridge Command** Give general orders for your ship, allowing AI or player consoles to conduct actual ship operations.
+* **Bridge Consoles** Manage specific parts of the ship's operations, in single player to micromanage or in multiplayer as a crew.
+* **Fleet Command** Manage a fleet from your flagship, sending ships and flotilla to accomplish large-scale objectives.
+
+## Campaigns
+
+Storyline gameplay is driven by Campaigns, loosely scripted story "seasons" in the series. Campaigns are set in open-ended universes. The player has their ship, and that is the only constant. The admiralty will send orders with engagements for the player, but the player is also given the chance to take liberties to explore on their own. Engagements are set story pieces with predefined objectives. In early play, engagements are ordered by the admiralty to the player. As the player advances, the campaign orders will loosen, allowing the player significantly more liberty (as well as resources) in achieving the objectives set by the admiralty. By the end of the storyline, the player will themselves be setting admiralty objectives.
+
+### Engagements
+
+1. **Hunt Pirates** In this early engagement, the player will be in command of their ship orbiting an asteroid. The Admiralty has ordered the ship to destroy a rogue pirate ship, also in orbit around the asteroid. The two ships begin in similar orbits. The captain must order his ship through appropriate commands to seek and destroy the enemy. Serves as a tutorial level for basic navigation and combat operations.
+
+1. **Hunt Pirate Base** As a follow up to the previous mission, the ship has been ordered to seek out the pirate's base of operations on a nearby asteroid. The player must lead his ship through basic interplanetary navigation, performing repairs from the prior engagement, and performing science operations to find the pirate installation. More advanced planetary navigation might be necessary when entering the system, to find an appropriate orbit for bombardment.
+
+1. **Capture station** With a small fleet, the player has arrived in a system and must attack a station at a known location. Includes tactical "capture" operations (perhaps special "torpedoes" with marines?), and includes multi-ship engagement.
+
+1. **Explore new system** A new tramline has been discovered. Lead a fleet through the line, secure the far end, and begin exploring the new system. Science to discover the planets, asteroids, and locations of interest within the system. Secure those locations, and begin colonization work.
+
+1. **Neutralize planet** With a large fleet, the player must neutralize a planet held by enemy forces. The player has several options, including marine assault, orbital bombardment, and asteroid attack. Each has benefits and costs: marine assault will be very expensive on fleet personnel, but earns the planet as an installation for the fleet. Orbital bombardment will be quick, but somewhat costly on both the current fleet and the potential planetary installation. Asteroid bombardment will take the most time, but have the fewest current costs at the expense of completely destroying the installation.
+
+1. **Blockade system** With a large fleet, blockade a star system. Position your warships at key graviational points within the system, to destroy trade vessels as they jump in and as they coast around the system on interplanetary trajectories. Pillage the system, destroying key installations providing personell, ships, and supplies.
+
+1. **Capture Binary System** The ultimate in the main game, the player must command a large fleet to capture a well-fortified star in a binary system. The primary has a wealthy planetary system. The secondary orbits at a distance of ~6 light-months. The player can stage in one or more of several nearby systems, committing as many resources as necessary. Or... the player can research technology to cause the secondary to undergo a [GRB](http://en.wikipedia.org/wiki/Gamma-ray_burst) pointed at the primary, and wait 7 months to attack.
+
+### Random Encounters
+
+* You are charting a new-ish system - tramline discovered 5 years ago, colonies from several factions. You are in orbit around the 4th planet, a gas giant, mass 0.8 Jupiters. It has a medium moon system: 3 large, a dozen small. Eight-band ring system, ending some 20Mm below your orbit, inclined ~10deg to you. During scans, an object is found in a nearby orbit with high heat signatures, small cross section, and low opacity. Likely an unknown vessel. Comms hails with tight-beam radio IIFF (Introduce / Identify Friend Foe). Unidentified object immediately burns for 75 seconds. Burn intensity produces mass estimate: small vessel, between 3 and 4 thousand tonnes. After burn, projected course towards nearest moon, the 5th from the planet of the 15 known moons. The moon has an average radius of ~95km, with its longest axis 115km. UFO's new course leads to periapsis with moon in 20 hours at an altitude of 150km, and will be behind moon relative to your current course for ~35 seconds, starting 5 minutes before periapsis. Given the burn rate just seen, the UFO could inject with eccentricity <1.0, inclination ~40 deg. with a 55 second burn, and 75 seconds to eccentricity 0. You can inject into the moon in 26 hours with a 2 minute burn immediately and an 80/120 second burn at periapsis (betwen 250 and 750km) with inclination between -70 and 70. You can inject into the moon in 14 hours with a continuous burn plan, at any altitude/eccentricty/inclination desired.
