@@ -12,6 +12,8 @@ Take command of a Stellar Naval Vessel (SNV) in a universe with physics from the
 
 ## [Development](./Development)
 
+## [Ecosystem](./Ecosystem)
+
 ## [Lore](./Lore)
 
 ## [Inspirations](./Inspirations)
