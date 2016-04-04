@@ -1,0 +1,1 @@
+Mechanism to distribute content in the core game, sharing profits. Players can pay to associate marketplace assets to their game accounts. Creators can register assets, ranging from ships and weapons through to complete campaigns. By leaving the code engine open source, the value add comes from access to content directly, and in hosting the marketplace and MMO servers.
