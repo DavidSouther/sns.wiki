@@ -1,3 +1,14 @@
 * **Realistic** Apart from the addition of Alderson Tram Lines, the game should be as "real to life" as possible. Where possible, for the "real" campaign, use available stellar data. For generated campaigns, use parameters consistent with known stellar configurations. Choose vessel and fleet metaphors consistent with modern naval terminology. Invent technologies within the possibilities of known physics.
 * **Fun** The game has to be fun. The interface should make it as easy as possible to allow the gameplay mechanics to work. Navigation especially will be a game of approximations. Use reasonable approximations where possible. We really don't want to be calculating n-body simulations, so star systems will not have long-term perturbations but should use closed-form time-based ellipses for large bodies in the system. The game should minimize minutia that the player must handle. That said, the minutia should allow emergent tactics to arise from gameplay. Allow reasonable time speeds for various gameplay pieces - while it would take weeks of real-time to travel between bodies, even in this world, the player needs to be able to do such travel speeds almost instantaneously when moving between missions, or slow the time down to give out-of-combat orders.
 * **Beautiful** We are rendering large volumes of nothing, making the player realize the vastness of space. The game must then be beautiful in its piece environments. Stars should pop. Planets have atmosphere. The ships are elegant, metal beats. The interface has to be slick and straight-forward.
+  * [Planet / Terrain](https://critique.corp.google.com/#review/124448706)
+  * [Nebula Background](http://i.huffpost.com/gen/2409604/images/o-BEST-SPACE-PHOTOS-2014-facebook.jpg)
+  * [Nebula Background](http://www.unoosa.org/res/timeline/index_html/space-2.jpg)
+  * [Nebula Background](http://science-all.com/images/wallpapers/space-pics/space-pics-15.jpg)
+  * [Galaxy or forming system](http://science-all.com/images/wallpapers/images-of-space/images-of-space-6.jpg)
+  * [Earthrise](http://cdn.history.com/sites/2/2014/02/space-race-H.jpeg)
+  * [Atmosphere](http://www.nasa.gov/sites/default/files/bwhi1apicaaamlo.jpg_large.jpg)
+  * [Atmosphere & Lights](http://www.nasa.gov/sites/default/files/thumbnails/image/iss045-e-25090a.jpg)
+  * [Satelite Swarm](http://www.space.com/images/i/000/051/090/i02/earth-debris-large.jpg?1445902580?interpolation=lanczos-none&downsize=640:*)
+  * [Satellite Swarm](http://www.universetoday.com/wp-content/uploads/2008/04/space-debris-1.jpg)
+  * [Planet Surfaces](https://i.kinja-img.com/gawker-media/image/upload/s--GVgRGYBZ--/c_scale,fl_progressive,q_80,w_800/clij6g4nwdp96zinapyn.jpg)
