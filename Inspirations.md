@@ -16,3 +16,12 @@ Long story short, none of these have the level of realism I'm looking for. I wan
 * [Artemis Bridge Commander](http://www.artemis.eochu.com/) Control entire ship, but no overarching realism. Encounters only, no grand space opera. No fleet level control.
 * [Sins of a Solar Empire](http://www.sinsofasolarempire.com/) Great scope and campaign. Lack of realistic physics. Great tech tree, but fleet command only - no consoles for coop Artemis style play.
 * [Faster Than Light](http://www.ftlgame.com/) Really good example of ship micro, but turn based; no physics.
+
+## Beautiful Vessels
+
+* AC45
+* J Class
+* Colgate 26
+* Iowa class
+* SR71
+* 
