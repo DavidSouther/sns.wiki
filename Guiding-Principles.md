@@ -4,8 +4,6 @@
   * [Planet / Terrain](https://critique.corp.google.com/#review/124448706)
   * [Nebula Background](http://i.huffpost.com/gen/2409604/images/o-BEST-SPACE-PHOTOS-2014-facebook.jpg)
   * [Nebula Background](http://www.unoosa.org/res/timeline/index_html/space-2.jpg)
-  * [Nebula Background](http://science-all.com/images/wallpapers/space-pics/space-pics-15.jpg)
-  * [Galaxy or forming system](http://science-all.com/images/wallpapers/images-of-space/images-of-space-6.jpg)
   * [Earthrise](http://cdn.history.com/sites/2/2014/02/space-race-H.jpeg)
   * [Atmosphere](http://www.nasa.gov/sites/default/files/bwhi1apicaaamlo.jpg_large.jpg)
   * [Atmosphere & Lights](http://www.nasa.gov/sites/default/files/thumbnails/image/iss045-e-25090a.jpg)
